@@ -1,0 +1,2 @@
+# Este projeto utiliza apenas bibliotecas padrão do Python (json, os, datetime,
+# dataclasses, uuid). Nenhuma dependência externa é necessária.
